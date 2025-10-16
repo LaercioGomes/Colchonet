@@ -1,0 +1,12 @@
+<%= simple_form_for @user do |f| %>
+  <%= f.input :full_name %>
+  <%= f.input :location %>
+  <%= f.input :email %>
+  <%= f.input :password %>
+  <%= f.input :password_confirmation %>
+  <%= f.input :bio %>
+
+  <%= f.button :submit, "Salvar", class: "btn btn-primary" %>
+<% end %>
+
+

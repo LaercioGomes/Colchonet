@@ -1,0 +1,9 @@
+<h1><%= t 'users.show.title', :user_name => @user.full_name %> </h1>
+<ul>
+<li><%= t 'users.show.location', :location => @user.location %> </li>
+<li><%= t 'users.show.bio', :bio => @user.bio %> </li>
+</ul>
+<%= link_to t('users.show.edit'), edit_user_path(@user) %>
+
+ <h1>Cadastro</h1>
+ <%= render 'form' %>
